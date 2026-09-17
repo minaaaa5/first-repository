@@ -1,6 +1,6 @@
 def gcd(a, b):
     while b:
         a, b = b, a % b
-    return a
+    return b
 
-print(gcd(91, 35))
+print(gcd(91, 70))
